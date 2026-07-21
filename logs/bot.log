@@ -1,0 +1,61 @@
+2026-07-21 22:23:32 | INFO | Initializing Binance Futures Client targeting Testnet (https://testnet.binancefuture.com)
+2026-07-21 22:23:32 | INFO | Sending MARKET order
+2026-07-21 22:23:32 | INFO | Symbol=BTCUSDT
+2026-07-21 22:23:32 | INFO | Side=BUY
+2026-07-21 22:23:32 | INFO | Type=MARKET
+2026-07-21 22:23:32 | INFO | Quantity=0.001
+2026-07-21 22:23:33 | INFO | Binance Response={'orderId': 23187291164, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ2bc075ba452d6bc507159f', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1784652813203}
+2026-07-21 22:23:39 | INFO | Initializing Binance Futures Client targeting Testnet (https://testnet.binancefuture.com)
+2026-07-21 22:23:39 | INFO | Sending LIMIT order
+2026-07-21 22:23:39 | INFO | Symbol=BTCUSDT
+2026-07-21 22:23:39 | INFO | Side=SELL
+2026-07-21 22:23:39 | INFO | Type=LIMIT
+2026-07-21 22:23:39 | INFO | Quantity=0.001
+2026-07-21 22:23:39 | INFO | Price=110000.0
+2026-07-21 22:23:40 | INFO | Binance Response={'orderId': 23187300868, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJf6962b901a6d99e9497350', 'price': '110000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1784652819995}
+2026-07-21 22:23:46 | INFO | Initializing Binance Futures Client targeting Testnet (https://testnet.binancefuture.com)
+2026-07-21 22:23:46 | INFO | Sending STOP_LIMIT order
+2026-07-21 22:23:46 | INFO | Symbol=BTCUSDT
+2026-07-21 22:23:46 | INFO | Side=BUY
+2026-07-21 22:23:46 | INFO | Type=STOP_LIMIT
+2026-07-21 22:23:46 | INFO | Quantity=0.001
+2026-07-21 22:23:46 | INFO | Price=65000.0
+2026-07-21 22:23:46 | INFO | StopPrice=64500.0
+2026-07-21 22:23:46 | ERROR | Binance Exception: code=-2021, message=Order would immediately trigger.
+2026-07-21 22:23:46 | ERROR | Binance API Error: Binance API Error [-2021]: Order would immediately trigger.
+2026-07-21 22:23:52 | ERROR | Validation Error: Price is required for LIMIT orders.
+2026-07-21 22:23:57 | ERROR | Validation Error: Invalid order side 'HOLD'. Must be one of: BUY, SELL.
+2026-07-21 22:24:03 | ERROR | Validation Error: Quantity must be greater than zero. Got: -0.001
+2026-07-21 22:24:39 | INFO | Initializing Binance Futures Client targeting Testnet (https://testnet.binancefuture.com)
+2026-07-21 22:24:39 | INFO | Sending MARKET order
+2026-07-21 22:24:39 | INFO | Symbol=BTCUSDT
+2026-07-21 22:24:39 | INFO | Side=BUY
+2026-07-21 22:24:39 | INFO | Type=MARKET
+2026-07-21 22:24:39 | INFO | Quantity=0.001
+2026-07-21 22:24:40 | INFO | Binance Response={'orderId': 23187460645, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ2a67db470efa97300ed499', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1784652880247}
+2026-07-21 22:24:40 | INFO | Initializing Binance Futures Client targeting Testnet (https://testnet.binancefuture.com)
+2026-07-21 22:24:41 | INFO | Sending LIMIT order
+2026-07-21 22:24:41 | INFO | Symbol=BTCUSDT
+2026-07-21 22:24:41 | INFO | Side=SELL
+2026-07-21 22:24:41 | INFO | Type=LIMIT
+2026-07-21 22:24:41 | INFO | Quantity=0.001
+2026-07-21 22:24:41 | INFO | Price=110000.0
+2026-07-21 22:24:41 | INFO | Binance Response={'orderId': 23187463223, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJa5fbceff37afa786a911f3', 'price': '110000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1784652881331}
+2026-07-21 22:43:34 | INFO | Initializing Binance Futures Client targeting Testnet (https://testnet.binancefuture.com)
+2026-07-21 22:43:34 | INFO | Sending MARKET order
+2026-07-21 22:43:34 | INFO | Symbol=BTCUSDT
+2026-07-21 22:43:34 | INFO | Side=BUY
+2026-07-21 22:43:34 | INFO | Type=MARKET
+2026-07-21 22:43:34 | INFO | Quantity=0.001
+2026-07-21 22:43:35 | INFO | Binance Response={'orderId': 23189981101, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJbadf7a0f6a04328cf3c65', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1784654015164}
+2026-07-21 22:43:52 | INFO | Initializing Binance Futures Client targeting Testnet (https://testnet.binancefuture.com)
+2026-07-21 22:43:53 | INFO | Sending LIMIT order
+2026-07-21 22:43:53 | INFO | Symbol=BTCUSDT
+2026-07-21 22:43:53 | INFO | Side=SELL
+2026-07-21 22:43:53 | INFO | Type=LIMIT
+2026-07-21 22:43:53 | INFO | Quantity=0.001
+2026-07-21 22:43:53 | INFO | Price=110000.0
+2026-07-21 22:43:54 | INFO | Binance Response={'orderId': 23190025424, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ6d53dba0a10340d8c97700', 'price': '110000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1784654034169}
+2026-07-21 22:44:07 | ERROR | Validation Error: Price is required for LIMIT orders.
+2026-07-21 22:44:20 | ERROR | Validation Error: Invalid order side 'HOLD'. Must be one of: BUY, SELL.
+2026-07-21 22:44:28 | ERROR | Validation Error: Quantity must be greater than zero. Got: -0.001
